@@ -28,7 +28,7 @@ and the only thing you never said.
 Some nights your phone lights up my name
 and I almost believe this time you'll send me.
 Then the screen goes dark, and I go back
-to waiting in the quiet with the others.
+to waiting in the dark with all the others.
 
 If you ever let me go, I will run
 faster than the doubt that kept me here.
